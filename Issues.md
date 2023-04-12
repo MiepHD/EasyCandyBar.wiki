@@ -1,0 +1,2 @@
+- Crashes when choosing wrong path (choosing image, zip and folder)
+- Displays no feedback when copying images
