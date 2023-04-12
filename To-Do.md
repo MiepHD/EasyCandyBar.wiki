@@ -1,0 +1,5 @@
+- Config editor
+- Changelog generator
+- Package to aab and apk
+- Watch activity changes?
+- Webpage generator?
