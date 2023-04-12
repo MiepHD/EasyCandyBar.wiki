@@ -1,0 +1,5 @@
+- List of finished icons
+- List of requested icons
+- Icon page with editable information
+- Import from Candybar or similar project
+- Import an icon request
