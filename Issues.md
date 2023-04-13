@@ -1,1 +1,1 @@
-- Displays no feedback when copying images
+- No feedback that images are still being copied
