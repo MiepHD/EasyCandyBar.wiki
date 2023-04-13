@@ -1,2 +1,1 @@
-- Crashes when choosing wrong path (choosing zip)
 - Displays no feedback when copying images
