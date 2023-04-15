@@ -1,1 +1,2 @@
 Welcome to the EasyCandyBar wiki!
+![hLZVRzis47xNNw5XBnvSzM6FHb4iSP8rGDe4SOOEUnbewMApaKYDfEAwZV_t7Nz9f4Ix6R275X7lUBpxxkFTqRz9HOJgcZhxIMsXWRmaOirPiH5adsNoYR9SS0bPfgYg8RyaShyahDgV4v5bBIcVo0PonYie6bvrDSZyUvRdNl1eF_Eyh8cK-HL5XRrKqBZbF9_3LogLNErPEPDAKBRvPP6lEQ-1CA_IF5](https://user-images.githubusercontent.com/63968466/232215725-3158c6bc-3604-45d1-84b3-83f039e929d5.png)
